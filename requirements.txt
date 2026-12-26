@@ -1,4 +1,0 @@
-ipykernel
-dotenv
-groq
-ipython
