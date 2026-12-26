@@ -1,0 +1,7 @@
+ipykernel
+dotenv
+groq
+ipython
+pypdf
+gradio
+requests
